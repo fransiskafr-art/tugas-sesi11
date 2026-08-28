@@ -1,0 +1,5 @@
+node_modules/
+screenshots/current/*
+screenshots/diff/*
+!screenshots/current/.gitkeep
+!screenshots/diff/.gitkeep

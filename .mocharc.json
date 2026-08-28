@@ -1,0 +1,4 @@
+{
+  "timeout": 30000,
+  "spec": "specs/**/*.spec.js"
+}
